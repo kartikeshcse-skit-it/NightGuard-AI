@@ -250,6 +250,6 @@ function App(){
      <div class="insight"><span class="fi" style=${{color:COL[lvl]}}>${fi}%</span><span><b>Fatigue index</b><br/>${insight}</span></div>
      <div class="stats">
       <div class=${'status s'+lvl}>${lvl?NAME[lvl]:r.lost?'FACE NOT VISIBLE':r.ear==null?'NO FACE / STANDBY':NAME[0]}</div>
-      <div class="stat"><small>EAR</small><b style=${{color:r.ear!=null&&r.ear<TH?COL[2]:'var(--tx)'}}>${r.ear==null?'--':r.ear.toFixed(2)}</b></div>
+      <div class="stat"><small>EAR</small><b style=${{color:r.ear!=null&&r.ear<TH?COL[2]:'var(--tx)'}}>${r.ear==null?'--':r.ear.toFixed(2)}</b></div> 
       <div class="stat"><small>BLINKS</small><b>${r.blinks}</b></div>
       <div class="stat"><small>ALERT TIMER (EYES)</small><b
